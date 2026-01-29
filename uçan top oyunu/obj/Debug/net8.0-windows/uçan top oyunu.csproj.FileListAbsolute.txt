@@ -1,0 +1,34 @@
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.exe
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.deps.json
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.runtimeconfig.json
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.dll
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.pdb
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan_top_oyunu.Form1.resources
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.csproj.GenerateResource.cache
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.AssemblyInfoInputs.cache
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.AssemblyInfo.cs
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.csproj.CoreCompileInputs.cache
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.dll
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\refint\uçan top oyunu.dll
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.pdb
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.genruntimeconfig.cache
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\ref\uçan top oyunu.dll
+C:\Users\burak\OneDrive\Masaüstü\C# uçan top oyunu eyüp\Uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan_top_oyunu.Properties.Resources.resources
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.exe
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.deps.json
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.runtimeconfig.json
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.dll
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\bin\Debug\net8.0-windows\uçan top oyunu.pdb
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan_top_oyunu.Form1.resources
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan_top_oyunu.Properties.Resources.resources
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.csproj.GenerateResource.cache
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.AssemblyInfoInputs.cache
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.AssemblyInfo.cs
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.csproj.CoreCompileInputs.cache
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.dll
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\refint\uçan top oyunu.dll
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.pdb
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\uçan top oyunu.genruntimeconfig.cache
+C:\Users\brkdr\Desktop\C# uçan top oyunu eyüp\uçan top oyunu\uçan top oyunu\obj\Debug\net8.0-windows\ref\uçan top oyunu.dll
